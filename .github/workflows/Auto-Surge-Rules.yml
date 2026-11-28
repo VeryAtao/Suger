@@ -165,8 +165,8 @@ jobs:
           process_rule "$URL_PROXY" "TelegramASN.list" "阿涛Atao的「TelegramASN」规则"
 
           # MagicRule 仓库
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Twitter_rules_0924ca0971e18745.list"
-          process_rule "$URL_PROXY" "X(Twitter).list" "阿涛Atao的「iCloud」规则"
+          URL_PROXY="https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Twitter/Twitter_Resolve.list"
+          process_rule "$URL_PROXY" "X(Twitter).list" "阿涛Atao的「X(Twitter)」规则"
           
           URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/iCloud_rules_2ed29d3d438b7646.list"
           process_rule "$URL_PROXY" "iCloud.list" "阿涛Atao的「iCloud」规则"
