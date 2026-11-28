@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「AIGC」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Surge
-# UPDATED: 2026.11.27 10:50:51
-# TOTAL: 358
+# UPDATED: 2026.11.28 23:57:33
+# TOTAL: 357
 
 # ======= 手动维护规则 ========
 # Cursor
@@ -67,7 +67,6 @@ DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,idetoolkits-hostedfiles.amazonaws.com
 DOMAIN,idetoolkits.amazonwebservices.com
 DOMAIN,in.appcenter.ms
-DOMAIN,inference.codeium.com
 DOMAIN,jules.google.com
 DOMAIN,llama.developer.meta.com
 DOMAIN,location.microsoft.com
