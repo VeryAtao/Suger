@@ -1,55 +1,28 @@
+- name: Compare Browser and Curl Requests
+  run: |
+    URL="https://magicrule.pages.dev/data/_shared/artifacts/GoogleFCM_rules_4f25d01f26a5f22c.list"
 
-name: Debug-MagicRule
+    echo "===== Test 1: Default curl ====="
+    curl -sSL \
+      -o /tmp/default.txt \
+      -w "HTTP: %{http_code}\nFinal URL: %{url_effective}\n" \
+      "$URL"
 
-on:
-  workflow_dispatch:
+    echo "===== Test 2: Browser User-Agent ====="
+    curl -sSL \
+      -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36" \
+      -o /tmp/browser.txt \
+      -w "HTTP: %{http_code}\nFinal URL: %{url_effective}\n" \
+      "$URL"
 
-jobs:
-  debug:
-    runs-on: ubuntu-latest
+    echo "===== Test 3: Browser-like Headers ====="
+    curl -sSL \
+      -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36" \
+      -H "Accept: text/plain,*/*" \
+      -H "Accept-Language: zh-CN,zh;q=0.9,en;q=0.8" \
+      -o /tmp/browser-headers.txt \
+      -w "HTTP: %{http_code}\nFinal URL: %{url_effective}\n" \
+      "$URL"
 
-    steps:
-      - name: Debug MagicRule URLs
-        run: |
-          set +e
-
-          URLS=(
-            "https://magicrule.pages.dev/data/_shared/artifacts/GoogleFCM_rules_4f25d01f26a5f22c.list"
-            "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_329ca26de78c21fe.list"
-            "https://magicrule.pages.dev/data/_shared/artifacts/China_domain-set_beb3d5e7a3bf4d87.list"
-          )
-
-          for URL in "${URLS[@]}"; do
-            echo "===================================="
-            echo "测试地址: $URL"
-
-            BODY=$(mktemp)
-            HEADERS=$(mktemp)
-
-            HTTP_CODE=$(curl -sS -L \
-              --connect-timeout 15 \
-              --max-time 120 \
-              -D "$HEADERS" \
-              -o "$BODY" \
-              -w "%{http_code}" \
-              "$URL")
-
-            CURL_EXIT=$?
-
-            echo "HTTP 状态码: $HTTP_CODE"
-            echo "CURL 退出码: $CURL_EXIT"
-
-            echo "===== RESPONSE HEADERS ====="
-            cat "$HEADERS"
-
-            echo "===== RESPONSE BODY ====="
-            head -n 5 "$BODY"
-
-            if [ "$HTTP_CODE" = "200" ] && [ -s "$BODY" ]; then
-              echo "测试结果: 下载成功"
-            else
-              echo "测试结果: 下载异常"
-            fi
-
-            rm -f "$BODY" "$HEADERS"
-          done
+    echo "===== Response sizes ====="
+    wc -c /tmp/default.txt /tmp/browser.txt /tmp/browser-headers.txt
