@@ -1,7 +1,7 @@
 
 # 深巷有喵的「Surge」上游同步规则
 # 版本：1.1
-# 日期：2026.11.28
+# 日期：2026.11.29
 # 作者：https://github.com/VeryAtao/Surge
 
 name: Auto-Surge-Rules
@@ -9,7 +9,7 @@ name: Auto-Surge-Rules
 # 触发器配置
 on:
   schedule:
-    # 北京时间每天 04:00 执行
+    # 北京时间每天 04:17 执行
     - cron: '17 20 * * *'
   workflow_dispatch:
 
@@ -29,7 +29,67 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      # 步骤 2：下载、清洗、合并、去重
+      # 步骤 2：安装并启动 Shadowsocks 客户端
+      - name: Setup Shadowsocks Proxy
+        shell: bash
+        env:
+          SS_SERVER: ${{ secrets.SS_SERVER }}
+          SS_PORT: ${{ secrets.SS_PORT }}
+          SS_PASSWORD: ${{ secrets.SS_PASSWORD }}
+          SS_METHOD: ${{ secrets.SS_METHOD }}
+        run: |
+          set -Eeuo pipefail
+
+          # 检查 Secrets 是否完整
+          for name in SS_SERVER SS_PORT SS_PASSWORD SS_METHOD; do
+            if [[ -z "${!name:-}" ]]; then
+              echo "::error::GitHub Secret $name 未配置"
+              exit 1
+            fi
+          done
+
+          # 安装 Shadowsocks-libev
+          sudo apt-get update
+          sudo apt-get install -y shadowsocks-libev
+
+          # 启动本地 SOCKS5 代理
+          sudo ss-local \
+            -s "$SS_SERVER" \
+            -p "$SS_PORT" \
+            -k "$SS_PASSWORD" \
+            -m "$SS_METHOD" \
+            -b 127.0.0.1 \
+            -l 1080 \
+            > /tmp/ss-local.log 2>&1 &
+
+          echo $! > /tmp/ss-local.pid
+
+          # 等待本地代理启动
+          for i in $(seq 1 15); do
+            if ! kill -0 "$(cat /tmp/ss-local.pid)" 2>/dev/null; then
+              echo "::error::Shadowsocks 客户端启动失败"
+              cat /tmp/ss-local.log
+              exit 1
+            fi
+
+            if curl -sS \
+              --proxy socks5h://127.0.0.1:1080 \
+              --connect-timeout 5 \
+              --max-time 20 \
+              -o /dev/null \
+              https://magicrule.pages.dev/; then
+              echo "Shadowsocks SOCKS5 代理连接成功"
+              exit 0
+            fi
+
+            sleep 2
+          done
+
+          echo "::error::无法通过 Shadowsocks 访问 MagicRule"
+          cat /tmp/ss-local.log
+          exit 1
+
+      # 步骤 3：下载、清洗、合并、去重
       - name: Download, Merge and Filter Rules
         shell: bash
         run: |
@@ -41,6 +101,8 @@ jobs:
 
           # ==========================================
           # 通用下载函数
+          # MagicRule 自动走 Shadowsocks
+          # 其他规则源保持直连
           # ==========================================
           download_file() {
             local source_url="$1"
@@ -48,18 +110,31 @@ jobs:
             local http_code=""
             local curl_exit=0
 
+            local -a curl_args=(
+              -sS
+              -L
+              --connect-timeout 15
+              --max-time 120
+              --retry 2
+              --retry-delay 3
+              -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+              -H "Accept: text/plain,*/*"
+              -H "Accept-Language: zh-CN,zh;q=0.9,en;q=0.8"
+            )
+
             rm -f "$output_file"
 
             echo "请求地址：$source_url"
 
-            http_code=$(curl -sS -L \
-              --connect-timeout 15 \
-              --max-time 120 \
-              --retry 2 \
-              --retry-delay 3 \
-              -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36" \
-              -H "Accept: text/plain,*/*" \
-              -H "Accept-Language: zh-CN,zh;q=0.9,en;q=0.8" \
+            # 仅 MagicRule 域名使用代理
+            if [[ "$source_url" == https://magicrule.pages.dev/* ]]; then
+              echo "下载方式：Shadowsocks SOCKS5 代理"
+              curl_args+=(--proxy socks5h://127.0.0.1:1080)
+            else
+              echo "下载方式：直连"
+            fi
+
+            http_code=$(curl "${curl_args[@]}" \
               -o "$output_file" \
               -w "%{http_code}" \
               "$source_url") || curl_exit=$?
@@ -380,7 +455,7 @@ jobs:
           rm -f "$proxy_temp" "$proxy_download_temp"
 
       # ==========================================
-      # 步骤 3：Git 提交与推送
+      # 步骤 4：Git 提交与推送
       # ==========================================
       - name: Commit and Push Changes
         shell: bash
