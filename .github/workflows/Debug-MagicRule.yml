@@ -10,5 +10,4 @@ jobs:
       - name: Debug MagicRule in Actions
         run: |
           curl -sS -D - -o /dev/null \
-            "https://magicrule.pages.dev/data/_shared/artifacts/China_domain-set_beb3d5e7a3bf4d87.list"
             "https://magicrule.pages.dev/data/_shared/artifacts/iCloud_rules_2ed29d3d438b7646.list"
