@@ -272,17 +272,27 @@ jobs:
           # ==========================================
           # 第一部分：常规规则同步
           # ==========================================
+          # Loyalsoldier 仓库
+          URL_PROXY="https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt"
+          process_rule "$URL_PROXY" "China.list" "阿涛 Atao的「China」规则" "Loyalsoldier"
+
+          URL_PROXY="https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/cncidr.txt"
+          process_rule "$URL_PROXY" "ChinaCIDR.list" "阿涛 Atao的「ChinaCIDR」规则" "Loyalsoldier"
+
           # blackmatrix7 仓库
+          URL_PROXY="https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list"
+          process_rule "$URL_PROXY" "X(Twitter).list" "阿涛Atao的「X(Twitter)」规则"
+          
+          URL_PROXY="https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GoogleFCM/GoogleFCM.list"
+          process_rule "$URL_PROXY" "GoogleFCM.list" "阿涛Atao的「GoogleFCM」规则"
+          
           URL_PROXY="https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list"
           process_rule "$URL_PROXY" "GitHub.list" "阿涛Atao的「GitHub」规则"
+          
           # 推送
           URL_PROXY="https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/loon/apns.list"
           process_rule "$URL_PROXY" "AppleAPns.list" "阿涛Atao的「AppleAPns」规则"
           
-          # Loyalsoldier 仓库
-          URL_PROXY="https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/cncidr.txt"
-          process_rule "$URL_PROXY" "ChinaCIDR.list" "阿涛Atao的「ChinaCIDR」规则"
-
           # Sukka 仓库
           URL_PROXY="https://ruleset.skk.moe/List/ip/telegram.conf"
           process_rule "$URL_PROXY" "Telegram.list" "阿涛Atao的「Telegram」规则"
@@ -298,70 +308,53 @@ jobs:
           URL_PROXY="https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.Telegram.list"
           process_rule "$URL_PROXY" "TelegramASN.list" "阿涛Atao的「TelegramASN」规则"
 
-          # MagicRule 仓库
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Twitter_rules_0924ca0971e18745.list"
-          process_rule "$URL_PROXY" "X(Twitter).list" "阿涛Atao的「X(Twitter)」规则"
+          # Matrix-io 仓库
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/Apple.list"
+          process_rule "$URL_PROXY" "Apple.list" "阿涛Atao的「Apple」规则" "Matrix-io"
           
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/iCloud_rules_2ed29d3d438b7646.list"
-          process_rule "$URL_PROXY" "iCloud.list" "阿涛Atao的「iCloud」规则"
-          
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/GoogleFCM_rules_4f25d01f26a5f22c.list"
-          process_rule "$URL_PROXY" "GoogleFCM.list" "阿涛Atao的「GoogleFCM」规则"
-          
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/China_domain-set_beb3d5e7a3bf4d87.list"
-          process_rule "$URL_PROXY" "China.list" "阿涛Atao的「China」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/Google.list"
+          process_rule "$URL_PROXY" "Google.list" "阿涛Atao的「Google」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_50be57f093bd1fff.list"
-          process_rule "$URL_PROXY" "Apple.list" "阿涛Atao的「Apple」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/Facebook.list"
+          process_rule "$URL_PROXY" "Facebook.list" "阿涛Atao的「Facebook」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list"
-          process_rule "$URL_PROXY" "Google.list" "阿涛Atao的「Google」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/Microsoft.list"
+          process_rule "$URL_PROXY" "Microsoft.list" "阿涛Atao的「Microsoft」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Instagram_rules_7a25b214a1a8549b.list"
-          process_rule "$URL_PROXY" "Instagram.list" "阿涛Atao的「Instagram」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/YouTube.list"
+          process_rule "$URL_PROXY" "YouTube.list" "阿涛Atao的「YouTube」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Facebook_rules_d466caed63d7550c.list"
-          process_rule "$URL_PROXY" "Facebook.list" "阿涛Atao的「Facebook」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/Netflix.list"
+          process_rule "$URL_PROXY" "Netflix.list" "阿涛Atao的「Netflix」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_7fd3d40967dabeef.list"
-          process_rule "$URL_PROXY" "Microsoft.list" "阿涛Atao的「Microsoft」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/Disney.list"
+          process_rule "$URL_PROXY" "Disney.list" "阿涛Atao的「Disney+」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_329ca26de78c21fe.list"
-          process_rule "$URL_PROXY" "YouTube.list" "阿涛Atao的「YouTube」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/Spotify.list"
+          process_rule "$URL_PROXY" "Spotify.list" "阿涛Atao的「Spotify」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Netflix_rules_56d52a775e1c2240.list"
-          process_rule "$URL_PROXY" "Netflix.list" "阿涛Atao的「Netflix」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/TikTok.list"
+          process_rule "$URL_PROXY" "TikTok.list" "阿涛Atao的「TikTok」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Disney_rules_2b565301c4989fb0.list"
-          process_rule "$URL_PROXY" "Disney.list" "阿涛Atao的「Disney」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/BiliBili.list"
+          process_rule "$URL_PROXY" "BiliBili.list" "阿涛Atao的「BiliBili」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Spotify_rules_f68f1309f01d1ad3.list"
-          process_rule "$URL_PROXY" "Spotify.list" "阿涛Atao的「Spotify」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/ChinaMedia.list"
+          process_rule "$URL_PROXY" "ChinaMedia.list" "阿涛Atao的「ChinaMedia」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/TikTok_rules_f1418ba5f368c034.list"
-          process_rule "$URL_PROXY" "TikTok.list" "阿涛Atao的「TikTok」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/GlobalMedia.list"
+          process_rule "$URL_PROXY" "GlobalMedia.list" "阿涛Atao的「GlobalMedia」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/BiliBili_rules_2465ea6448cc4fe0.list"
-          process_rule "$URL_PROXY" "BiliBili.list" "阿涛Atao的「BiliBili」规则" 
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/PayPal.list"
+          process_rule "$URL_PROXY" "PayPal.list" "阿涛Atao的「PayPal」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/ChinaMedia_rules_ea2d0c525bf1fe29.list"
-          process_rule "$URL_PROXY" "ChinaMedia.list" "阿涛Atao的「ChinaMedia」规则" 
-          
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/GlobalMedia_rules_cbbbcb6dca56af83.list"
-          process_rule "$URL_PROXY" "GlobalMedia.list" "阿涛Atao的「GlobalMedia」规则"  
-          
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Lan_rules_a7096f98ad43c9dc.list"
-          process_rule "$URL_PROXY" "LAN.list" "阿涛Atao的「LAN」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/WhatsApp.list"
+          process_rule "$URL_PROXY" "WhatsApp.list" "阿涛Atao的「WhatsApp」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/PayPal_rules_e33777c2ef792abd.list"
-          process_rule "$URL_PROXY" "PayPal.list" "阿涛Atao的「PayPal」规则"
+          URL_PROXY="https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/iCloud.list"
+          process_rule "$URL_PROXY" "iCloud.list" "阿涛Atao的「iCloud」规则" "Matrix-io"
 
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/Whatsapp_rules_a176cc536b62182d.list"
-          process_rule "$URL_PROXY" "Whatsapp.list" "阿涛Atao的「Whatsapp」规则"
-          
-          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/GlobalGame_rules_d8c6da812d5e7f0b.list"
-          process_rule "$URL_PROXY" "Game.list" "阿涛Atao的「Game」规则"
-          
+
           # AMEKIN 仓库
           URL_PROXY="https://raw.githubusercontent.com/AMEKIN/Surge/refs/heads/main/rules/Meta.list"
           process_rule "$URL_PROXY" "Meta.list" "阿涛Atao的「Meta」规则"  
