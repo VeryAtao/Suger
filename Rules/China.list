@@ -1,8 +1,8 @@
 # NAME: 阿涛 Atao的「China」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Surge
-# UPDATED: 2026.12.03 00:06:29
-# TOTAL: 110270
+# UPDATED: 2026.12.03 22:25:09
+# TOTAL: 110274
 
 # ======= 手动维护规则 ========
 # 博客
@@ -36719,6 +36719,7 @@ DOMAIN-SUFFIX,gdokpackaging.com
 DOMAIN-SUFFIX,gdolai.com
 DOMAIN-SUFFIX,gdou.com
 DOMAIN-SUFFIX,gdpace.com
+DOMAIN-SUFFIX,gdpass.com
 DOMAIN-SUFFIX,gdpcdz.com
 DOMAIN-SUFFIX,gdpdd.com
 DOMAIN-SUFFIX,gdpengquan.com
@@ -41712,6 +41713,7 @@ DOMAIN-SUFFIX,gzmould.com
 DOMAIN-SUFFIX,gzmpc.com
 DOMAIN-SUFFIX,gzmri.com
 DOMAIN-SUFFIX,gzmstech.com
+DOMAIN-SUFFIX,gzmtr.cc
 DOMAIN-SUFFIX,gzmtr.com
 DOMAIN-SUFFIX,gzmtrticket.com
 DOMAIN-SUFFIX,gzmylike.com
@@ -79927,6 +79929,7 @@ DOMAIN-SUFFIX,shenzheninvestment.com
 DOMAIN-SUFFIX,shenzhenjgw.com
 DOMAIN-SUFFIX,shenzhenlianhua.com
 DOMAIN-SUFFIX,shenzhenmakerfaire.com
+DOMAIN-SUFFIX,shenzhenmc.com
 DOMAIN-SUFFIX,shenzhenshouxin.com
 DOMAIN-SUFFIX,shenzhenshuixie.com
 DOMAIN-SUFFIX,shenzhentong.com
@@ -103793,6 +103796,7 @@ DOMAIN-SUFFIX,yoyojlb.com
 DOMAIN-SUFFIX,yoyokko.com
 DOMAIN-SUFFIX,yoyoogo.com
 DOMAIN-SUFFIX,yoyosc.com
+DOMAIN-SUFFIX,yoyoticket.com
 DOMAIN-SUFFIX,yoyotown.com
 DOMAIN-SUFFIX,yoyou.com
 DOMAIN-SUFFIX,yoytang.com
