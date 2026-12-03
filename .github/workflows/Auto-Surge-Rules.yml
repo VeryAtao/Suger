@@ -382,8 +382,8 @@ jobs:
           # B. Proxy 聚合源
           PROXY_SUBS=(
             "Telegram|https://ruleset.skk.moe/List/ip/telegram.conf"
-            "Github|https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_02fb1aed89680882.list"
-            "Proxy|https://magicrule.pages.dev/data/_shared/artifacts/Global_rules_b5f3bb33d8a4698a.list"
+            "Github|https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/GitHub.list"
+            "Proxy|https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/proxy.txt"
           )
 
           for sub in "${PROXY_SUBS[@]}"; do
