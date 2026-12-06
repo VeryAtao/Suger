@@ -1,12 +1,13 @@
 # NAME: 阿涛 Atao的「China」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Surge
-# UPDATED: 2026.12.05 10:26:56
-# TOTAL: 110179
+# UPDATED: 2026.12.06 09:41:23
+# TOTAL: 110180
 
 # ======= 手动维护规则 ========
 # 博客
 veryatao.com
+.2022627.xyz
 # 沉浸式翻译
 .immersivetranslate.com
 # 小佩宠物
