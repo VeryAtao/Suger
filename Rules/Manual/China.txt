@@ -1,5 +1,6 @@
 # 博客
 veryatao.com
+.2022627.xyz
 # 沉浸式翻译
 .immersivetranslate.com
 # 小佩宠物
