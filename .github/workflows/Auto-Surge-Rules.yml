@@ -294,6 +294,9 @@ jobs:
           process_rule "$URL_PROXY" "AppleAPns.list" "阿涛Atao的「AppleAPns」规则"
           
           # Sukka 仓库
+          URL_PROXY="https://ruleset.skk.moe/List/ip/lan.conf"
+          process_rule "$URL_PROXY" "LAN.list" "阿涛Atao的「LAN」规则"
+          
           URL_PROXY="https://ruleset.skk.moe/List/ip/telegram.conf"
           process_rule "$URL_PROXY" "Telegram.list" "阿涛Atao的「Telegram」规则"
           
