@@ -1,4 +1,3 @@
-<a href="https://ifdian.net/a/Rabbit-Spec"><img src="https://img.shields.io/badge/Support-爱发电-orange.svg?style=flat-square&logo=afdian" alt="Support on Afdian"></a> <a href="https://t.me/RabbitSpec"><img src="https://img.shields.io/badge/Telegram-我的频道-26A5E4.svg?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"></a> <a href="https://space.bilibili.com/7135720"><img src="https://img.shields.io/badge/Bilibili-汤圆__Lyric-FB7299.svg?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili 汤圆_Lyric"></a>
 <h1 align="center">Surge自用配置以及模块和脚本</h1>
 
 <p align="center">
@@ -8,9 +7,6 @@
 
 ### 配置链接
 > **稳定版 :** https://github.com/Rabbit-Spec/Surge/tree/Master/Conf<br>
-
-### 模块链接
-> **稳定版 :** https://github.com/Rabbit-Spec/Surge/tree/Master/Module<br>
 
 ### 「进阶」分流规则、重写规则及脚本
 > **公开版 :** https://github.com/blackmatrix7/ios_rule_script<br>
