@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「Google」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Surge
-# UPDATED: 2026.12.08 14:45:37
-# TOTAL: 25
+# UPDATED: 2026.12.08 21:39:19
+# TOTAL: 24
 
 # ======= 上游同步规则 ========
 DOMAIN-SUFFIX,1e100.net
@@ -23,7 +23,6 @@ DOMAIN-SUFFIX,gvt3.com
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube-nocookie.com
-DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-KEYWORD,gmail
