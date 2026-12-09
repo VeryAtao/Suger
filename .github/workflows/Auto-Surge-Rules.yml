@@ -273,6 +273,9 @@ jobs:
           # 第一部分：常规规则同步
           # ==========================================
           # Loyalsoldier 仓库
+          URL_PROXY="https://magicrule.pages.dev/data/_shared/artifacts/ChinaMobile_rules_7ef639ca052e31b7.list"
+          process_rule "$URL_PROXY" "China10086.list" "阿涛 Atao的「China10086」规则" "Loyalsoldier"
+          
           URL_PROXY="https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt"
           process_rule "$URL_PROXY" "China.list" "阿涛 Atao的「China」规则" "Loyalsoldier"
 
