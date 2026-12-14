@@ -1,10 +1,14 @@
 # NAME: 阿涛Atao的「AIGC」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Surge
-# UPDATED: 2026.12.13 16:35:01
-# TOTAL: 440
+# UPDATED: 2026.12.14 16:59:26
+# TOTAL: 443
 
 # ======= 手动维护规则 ========
+# Claude
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,yoti.com
 # Meta AI
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,metaaivm.com
