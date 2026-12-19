@@ -1,8 +1,8 @@
 # NAME: 阿涛 Atao的「China」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Surge
-# UPDATED: 2026.12.19 07:42:51
-# TOTAL: 108310
+# UPDATED: 2026.12.20 07:01:24
+# TOTAL: 108311
 
 # ======= 手动维护规则 ========
 #  花云
@@ -33120,6 +33120,7 @@ DOMAIN-SUFFIX,flaredup.com
 DOMAIN-SUFFIX,flash8.net
 DOMAIN-SUFFIX,flash8f.com
 DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flashgame163.com
 DOMAIN-SUFFIX,flashgene.com
 DOMAIN-SUFFIX,flashkrypton.com
