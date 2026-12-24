@@ -1,8 +1,8 @@
 # NAME: 阿涛 Atao的「China」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Surge
-# UPDATED: 2026.12.23 08:29:17
-# TOTAL: 108172
+# UPDATED: 2026.12.24 08:21:02
+# TOTAL: 108171
 
 # ======= 手动维护规则 ========
 #  花云
@@ -11,26 +11,26 @@ DOMAIN-SUFFIX,api-huacloud.com
 DOMAIN-SUFFIX,veryatao.com
 DOMAIN-SUFFIX,2022627.xyz
 # 沉浸式翻译
-.immersivetranslate.com
+DOMAIN-SUFFIX,immersivetranslate.com
 # 小佩宠物
-.petkit.com
-.petkit.cn
-.rtesvc.com
+DOMAIN-SUFFIX,petkit.com
+DOMAIN-SUFFIX,petkit.cn
+DOMAIN-SUFFIX,rtesvc.com
 # ASUS
-.asus.com
+DOMAIN-SUFFIX,asus.com
 # 1Password
-.agilebits.com
-.1password.com
-.1passwordusercontent.com
+DOMAIN-SUFFIX,agilebits.com
+DOMAIN-SUFFIX,1password.com
+DOMAIN-SUFFIX,1passwordusercontent.com
 # 圆刚采集卡
-.avermedia.com
+DOMAIN-SUFFIX,avermedia.com
 # Pokemon Sleep
-.sleep.pokemon
+DOMAIN-KEYWORD,sleep.pokemon
 # 鹅鸭杀
-cdp.cloud.unity3d.com
-config.uca.cloud.unity3d.com
+DOMAIN,cdp.cloud.unity3d.com
+DOMAIN,config.uca.cloud.unity3d.com
 # 猫点饭
-umami.mao.fan
+DOMAIN,umami.mao.fan
 
 # ======= 上游同步规则 ========
 DOMAIN,account-cn.alibabacloud.com
@@ -69483,7 +69483,6 @@ DOMAIN-SUFFIX,peterjxl.com
 DOMAIN-SUFFIX,petersonlian.com
 DOMAIN-SUFFIX,petgugu.com
 DOMAIN-SUFFIX,pethr.com
-DOMAIN-SUFFIX,petkit.com
 DOMAIN-SUFFIX,petktasia.com
 DOMAIN-SUFFIX,petly.net
 DOMAIN-SUFFIX,petmrchina.com
