@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「Proxy」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Surge
-# UPDATED: 2026.12.25 08:14:58
-# TOTAL: 26925
+# UPDATED: 2026.12.25 22:22:48
+# TOTAL: 26941
 
 # ======= 手动维护规则 ========
 # 大佬论坛
@@ -25,25 +25,83 @@ DOMAIN-SUFFIX,betterdisplay.pro
 DOMAIN-SUFFIX,tiktokcdn.com
 
 # ======= Telegram ========
-IP-CIDR,91.105.192.0/23,no-resolve
-IP-CIDR,91.108.4.0/22,no-resolve
-IP-CIDR,91.108.8.0/21,no-resolve
-IP-CIDR,91.108.16.0/21,no-resolve
-IP-CIDR,91.108.56.0/22,no-resolve
-IP-CIDR,95.161.64.0/20,no-resolve
+DOMAIN,api.imem.app
+DOMAIN,api.swiftgram.app
+DOMAIN-SUFFIX,cdn-telegram.org
+DOMAIN-SUFFIX,comments.app
+DOMAIN-SUFFIX,contest.com
+DOMAIN-SUFFIX,graph.org
+DOMAIN-SUFFIX,legra.ph
+DOMAIN-SUFFIX,mbrx.app
+DOMAIN-SUFFIX,quiz.directory
+DOMAIN-SUFFIX,stel.com
+DOMAIN-SUFFIX,t.me
+DOMAIN-SUFFIX,tdesktop.com
+DOMAIN-SUFFIX,telega.one
+DOMAIN-SUFFIX,telegra.ph
+DOMAIN-SUFFIX,telegram-cdn.org
+DOMAIN-SUFFIX,telegram.dog
+DOMAIN-SUFFIX,telegram.me
+DOMAIN-SUFFIX,telegram.org
+DOMAIN-SUFFIX,telegram.space
+DOMAIN-SUFFIX,telegramdownload.com
+DOMAIN-SUFFIX,telesco.pe
+DOMAIN-SUFFIX,tg.dev
+DOMAIN-SUFFIX,tx.me
+DOMAIN-SUFFIX,usercontent.dev
+DOMAIN-KEYWORD,nicegram
+IP-CIDR,109.239.140.0/24,no-resolve
+IP-CIDR,139.59.210.98/32,no-resolve
 IP-CIDR,149.154.160.0/20,no-resolve
-IP-CIDR,185.76.151.0/24,no-resolve
-IP-CIDR,194.221.250.50/32,no-resolve
+IP-CIDR,196.55.216.167/32,no-resolve
+IP-CIDR,5.28.192.0/18,no-resolve
+IP-CIDR,91.108.0.0/16,no-resolve
 IP-CIDR6,2001:67c:4e8::/48,no-resolve
 IP-CIDR6,2001:b28:f23c::/47,no-resolve
 IP-CIDR6,2001:b28:f23f::/48,no-resolve
-IP-CIDR6,2a0a:f280::/32,no-resolve
+IP-CIDR6,2a0a:f280::/29,no-resolve
+IP-ASN,211157,no-resolve
+IP-ASN,44907,no-resolve
+IP-ASN,59930,no-resolve
+IP-ASN,62014,no-resolve
+IP-ASN,62041,no-resolve
+PROCESS-NAME,nekox.messenger
+PROCESS-NAME,org.telegram.messenger
+PROCESS-NAME,telegram-desktop
+PROCESS-NAME,tw.nekomimi.nekogram
+PROCESS-NAME,xyz.nextalone.nagram
+OR,((IP-ASN,44907,no-resolve),(IP-ASN,59930,no-resolve),(IP-ASN,62014,no-resolve),(IP-ASN,62041,no-resolve),(IP-ASN,211157,no-resolve))
 # ======= Github ========
+DOMAIN-SUFFIX,atom.io
+DOMAIN-SUFFIX,dependabot.com
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,git.io
+DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
+DOMAIN-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,github-cloud.s3.amazonaws.com
+DOMAIN-SUFFIX,github.blog
 DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,github.community
+DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,github.io
 DOMAIN-SUFFIX,githubapp.com
 DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,githubhackathon.com
+DOMAIN-SUFFIX,githubnext.com
+DOMAIN-SUFFIX,githubpreview.dev
+DOMAIN-SUFFIX,githubstatus.com
+DOMAIN-SUFFIX,githubuniverse.com
 DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,myoctocat.com
+DOMAIN-SUFFIX,npm.community
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,npmjs.org
+DOMAIN-SUFFIX,opensource.guide
+DOMAIN-SUFFIX,rawgit.com
+DOMAIN-SUFFIX,rawgithub.com
+DOMAIN-SUFFIX,repo.new
+DOMAIN-SUFFIX,thegithubshop.com
 DOMAIN-KEYWORD,github
 # ======= Proxy ========
 DOMAIN,1l-hit.mail.ru
@@ -2737,7 +2795,6 @@ DOMAIN-SUFFIX,atlassian.net
 DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,atnext.com
 DOMAIN-SUFFIX,atokara.jp
-DOMAIN-SUFFIX,atom.io
 DOMAIN-SUFFIX,atomyze.ru
 DOMAIN-SUFFIX,atomyze.tech
 DOMAIN-SUFFIX,atos.net
@@ -5468,7 +5525,6 @@ DOMAIN-SUFFIX,cdkworkshop.com
 DOMAIN-SUFFIX,cdmatech.com
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,cdn-cookieyes.com
-DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,cdn-terapeak.com
 DOMAIN-SUFFIX,cdn-tinkoff.ru
 DOMAIN-SUFFIX,cdn-vk.net
@@ -6175,7 +6231,6 @@ DOMAIN-SUFFIX,comixzilla.com
 DOMAIN-SUFFIX,comm-verse.com
 DOMAIN-SUFFIX,commandandconquer.com
 DOMAIN-SUFFIX,commandcode.ai
-DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,commentshk.com
 DOMAIN-SUFFIX,commerceos.com
 DOMAIN-SUFFIX,commerzbank.ru
@@ -6227,7 +6282,6 @@ DOMAIN-SUFFIX,contactossexoecuador.com
 DOMAIN-SUFFIX,containersonaws.com
 DOMAIN-SUFFIX,contechacademy.com
 DOMAIN-SUFFIX,contentful.com
-DOMAIN-SUFFIX,contest.com
 DOMAIN-SUFFIX,context7.com
 DOMAIN-SUFFIX,convrgencegame.com
 DOMAIN-SUFFIX,cookiebot.com
@@ -6927,7 +6981,6 @@ DOMAIN-SUFFIX,deno.com
 DOMAIN-SUFFIX,deno.land
 DOMAIN-SUFFIX,dentalhypotheses.com
 DOMAIN-SUFFIX,dentry.jp
-DOMAIN-SUFFIX,dependabot.com
 DOMAIN-SUFFIX,depository.ru
 DOMAIN-SUFFIX,depositphotos.com
 DOMAIN-SUFFIX,deps.dev
@@ -10311,7 +10364,6 @@ DOMAIN-SUFFIX,ggsrv.com
 DOMAIN-SUFFIX,ggssl.com
 DOMAIN-SUFFIX,gh.io
 DOMAIN-SUFFIX,ghbi.ir
-DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,ghe.com
 DOMAIN-SUFFIX,ghettotube.com
 DOMAIN-SUFFIX,ghidra-sre.org
@@ -10369,24 +10421,14 @@ DOMAIN-SUFFIX,girlswelustfor.com
 DOMAIN-SUFFIX,girlsxxx.net
 DOMAIN-SUFFIX,gisplanning.com
 DOMAIN-SUFFIX,git-scm.com
-DOMAIN-SUFFIX,git.io
 DOMAIN-SUFFIX,gitbook.com
 DOMAIN-SUFFIX,gitbook.io
 DOMAIN-SUFFIX,gitgud.io
 DOMAIN-SUFFIX,github.ai
-DOMAIN-SUFFIX,github.blog
 DOMAIN-SUFFIX,github.career
-DOMAIN-SUFFIX,github.community
-DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,github1s.com
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,githubhackathon.com
 DOMAIN-SUFFIX,githubhelp.com
-DOMAIN-SUFFIX,githubnext.com
-DOMAIN-SUFFIX,githubpreview.dev
-DOMAIN-SUFFIX,githubstatus.com
 DOMAIN-SUFFIX,githubsupport.com
-DOMAIN-SUFFIX,githubuniverse.com
 DOMAIN-SUFFIX,gitlab-static.net
 DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,gitlab.io
@@ -10940,7 +10982,6 @@ DOMAIN-SUFFIX,grannylovesbbc.com
 DOMAIN-SUFFIX,grannylovesyoungcock.com
 DOMAIN-SUFFIX,grannytube.net
 DOMAIN-SUFFIX,granulate.io
-DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,grapheneos.app
 DOMAIN-SUFFIX,grapheneos.ca
 DOMAIN-SUFFIX,grapheneos.com
@@ -14332,7 +14373,6 @@ DOMAIN-SUFFIX,lede-project.org
 DOMAIN-SUFFIX,ledger.com
 DOMAIN-SUFFIX,left21.hk
 DOMAIN-SUFFIX,legaltracker.com
-DOMAIN-SUFFIX,legra.ph
 DOMAIN-SUFFIX,legsex.com
 DOMAIN-SUFFIX,legsjapan.com
 DOMAIN-SUFFIX,leisurepro.com
@@ -16568,7 +16608,6 @@ DOMAIN-SUFFIX,mynavi.jp
 DOMAIN-SUFFIX,mynetname.net
 DOMAIN-SUFFIX,mynike.com
 DOMAIN-SUFFIX,mynixos.com
-DOMAIN-SUFFIX,myoctocat.com
 DOMAIN-SUFFIX,myparagliding.com
 DOMAIN-SUFFIX,mypearson.com
 DOMAIN-SUFFIX,mypearsonenglish.ch
@@ -17366,9 +17405,6 @@ DOMAIN-SUFFIX,noxinfluencer.com
 DOMAIN-SUFFIX,noxygames.com
 DOMAIN-SUFFIX,nozomi.la
 DOMAIN-SUFFIX,npa.go.jp
-DOMAIN-SUFFIX,npm.community
-DOMAIN-SUFFIX,npmjs.com
-DOMAIN-SUFFIX,npmjs.org
 DOMAIN-SUFFIX,npnt.me
 DOMAIN-SUFFIX,npr.org
 DOMAIN-SUFFIX,npsboost.com
@@ -17906,7 +17942,6 @@ DOMAIN-SUFFIX,openresty.org
 DOMAIN-SUFFIX,openreview.net
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,opensea.io
-DOMAIN-SUFFIX,opensource.guide
 DOMAIN-SUFFIX,opensourceinsight.dev
 DOMAIN-SUFFIX,opensourceinsights.dev
 DOMAIN-SUFFIX,openspec.dev
@@ -19631,7 +19666,6 @@ DOMAIN-SUFFIX,quipelements.com
 DOMAIN-SUFFIX,quitccp.org
 DOMAIN-SUFFIX,quixel.com
 DOMAIN-SUFFIX,quixel.se
-DOMAIN-SUFFIX,quiz.directory
 DOMAIN-SUFFIX,quizlink.ru
 DOMAIN-SUFFIX,qumingwz.com
 DOMAIN-SUFFIX,quora.com
@@ -19752,8 +19786,6 @@ DOMAIN-SUFFIX,rationalwiki.org
 DOMAIN-SUFFIX,ravensoftware.com
 DOMAIN-SUFFIX,ravm.tv
 DOMAIN-SUFFIX,raw.githack.com
-DOMAIN-SUFFIX,rawgit.com
-DOMAIN-SUFFIX,rawgithub.com
 DOMAIN-SUFFIX,rawstory.com
 DOMAIN-SUFFIX,rayark.download
 DOMAIN-SUFFIX,rayark.net
@@ -19978,7 +20010,6 @@ DOMAIN-SUFFIX,renyurenquan.org
 DOMAIN-SUFFIX,renzhe.cloud
 DOMAIN-SUFFIX,repe21.com
 DOMAIN-SUFFIX,replit.com
-DOMAIN-SUFFIX,repo.new
 DOMAIN-SUFFIX,report-megafon.ru
 DOMAIN-SUFFIX,repotama.com
 DOMAIN-SUFFIX,repsils.no
@@ -22259,7 +22290,6 @@ DOMAIN-SUFFIX,t-technologies.ru
 DOMAIN-SUFFIX,t-tolk.ru
 DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,t.finance
-DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,t2.ru
 DOMAIN-SUFFIX,t66y.com
 DOMAIN-SUFFIX,taa-usa.org
@@ -22373,7 +22403,6 @@ DOMAIN-SUFFIX,tbsn.org
 DOMAIN-SUFFIX,tbssqh.org
 DOMAIN-SUFFIX,tconf.ru
 DOMAIN-SUFFIX,tcsbank.ru
-DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,tdev.by
 DOMAIN-SUFFIX,teacherfucksteens.com
 DOMAIN-SUFFIX,teachmyass.com
@@ -22452,20 +22481,11 @@ DOMAIN-SUFFIX,tele2.ru
 DOMAIN-SUFFIX,telebay.com
 DOMAIN-SUFFIX,telega.info
 DOMAIN-SUFFIX,telega.me
-DOMAIN-SUFFIX,telega.one
-DOMAIN-SUFFIX,telegra.ph
-DOMAIN-SUFFIX,telegram-cdn.org
 DOMAIN-SUFFIX,telegram-porn.com
-DOMAIN-SUFFIX,telegram.dog
-DOMAIN-SUFFIX,telegram.me
-DOMAIN-SUFFIX,telegram.org
-DOMAIN-SUFFIX,telegram.space
-DOMAIN-SUFFIX,telegramdownload.com
 DOMAIN-SUFFIX,telekom.com
 DOMAIN-SUFFIX,telekom.de
 DOMAIN-SUFFIX,telemundo.com
 DOMAIN-SUFFIX,telerik.com
-DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,telesec.de
 DOMAIN-SUFFIX,telesell.com
 DOMAIN-SUFFIX,telex.cc
@@ -22525,7 +22545,6 @@ DOMAIN-SUFFIX,tfhub.dev
 DOMAIN-SUFFIX,tfiflve.com
 DOMAIN-SUFFIX,tfsallin.net
 DOMAIN-SUFFIX,tg-me.com
-DOMAIN-SUFFIX,tg.dev
 DOMAIN-SUFFIX,tgdaily.co.kr
 DOMAIN-SUFFIX,tgirlcentral.com
 DOMAIN-SUFFIX,tgirlpostop.com
@@ -22609,7 +22628,6 @@ DOMAIN-SUFFIX,thegay.com
 DOMAIN-SUFFIX,thegayoffice.com
 DOMAIN-SUFFIX,thegeorgiascene.com
 DOMAIN-SUFFIX,thegioitinhoc.vn
-DOMAIN-SUFFIX,thegithubshop.com
 DOMAIN-SUFFIX,thegooglestore.com
 DOMAIN-SUFFIX,theguardian.com
 DOMAIN-SUFFIX,theguardiandns.com
@@ -23461,7 +23479,6 @@ DOMAIN-SUFFIX,twtrdns.net
 DOMAIN-SUFFIX,twttr.com
 DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twvid.com
-DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,tx5254.com
 DOMAIN-SUFFIX,txcloud.net
 DOMAIN-SUFFIX,txdirectv.com
@@ -23715,7 +23732,6 @@ DOMAIN-SUFFIX,useplannr.com
 DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,userapi.ru
 DOMAIN-SUFFIX,usercentrics.eu
-DOMAIN-SUFFIX,usercontent.dev
 DOMAIN-SUFFIX,userdrive.org
 DOMAIN-SUFFIX,userpxt.io
 DOMAIN-SUFFIX,usersdrive.com
