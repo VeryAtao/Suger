@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「Proxy」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Surge
-# UPDATED: 2026.12.25 22:22:48
-# TOTAL: 26941
+# UPDATED: 2026.12.26 07:59:06
+# TOTAL: 26942
 
 # ======= 手动维护规则 ========
 # 大佬论坛
@@ -25020,6 +25020,7 @@ DOMAIN-SUFFIX,welcomix.com
 DOMAIN-SUFFIX,weldberies.ru
 DOMAIN-SUFFIX,weldberres.ru
 DOMAIN-SUFFIX,weldberric.ru
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,wellberes.ru
 DOMAIN-SUFFIX,wellberies.ru
 DOMAIN-SUFFIX,wellfuckedwife.com
