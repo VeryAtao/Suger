@@ -1,3 +1,4 @@
+DOMAIN-SUFFIX,bestemby.com
 #  花云
 DOMAIN-SUFFIX,api-huacloud.com
 # 博客
