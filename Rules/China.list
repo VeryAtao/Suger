@@ -1,10 +1,11 @@
 # NAME: 阿涛 Atao的「China」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Surge
-# UPDATED: 2026.12.30 09:20:37
-# TOTAL: 108579
+# UPDATED: 2026.12.31 09:02:55
+# TOTAL: 108580
 
 # ======= 手动维护规则 ========
+DOMAIN-SUFFIX,bestemby.com
 #  花云
 DOMAIN-SUFFIX,api-huacloud.com
 # 博客
